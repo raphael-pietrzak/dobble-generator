@@ -1,0 +1,5 @@
+.venv/
+cartes_generees/
+__pycache__/
+*.pyc
+.DS_Store
